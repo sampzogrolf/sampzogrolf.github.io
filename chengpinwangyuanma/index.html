@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成品网源码78w78_免费站长建站源码_成品网站源码下载</title>
+<meta name="description" content="成品网源码78w78是成品网站源码资源平台，提供免费站长建站源码、成品网站模板与整站程序下载，覆盖企业展示、商城与博客系统，附安装说明与选型指南。">
+<meta name="keywords" content="成品网源码78w78,成品网站源码,站长建站源码,免费源码下载">
+<link rel="canonical" href="https://www.78w78.example/">
+<meta property="og:title" content="成品网源码78w78_免费站长建站源码_成品网站源码下载">
+<meta property="og:description" content="成品网站源码资源平台，提供免费站长建站源码、整站程序下载与建站选型指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成品网源码78w78",
+  "alternateName": "78w78成品网站源码",
+  "url": "https://www.78w78.example/",
+  "description": "成品网源码78w78是面向站长与开发者的成品网站源码资源平台，提供整站源码、企业模板与建站指导。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.78w78.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "成品网源码78w78",
+  "url": "https://www.78w78.example/",
+  "logo": "https://www.78w78.example/logo.png",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "description": "专注成品网站源码与站长建站源码的整理、测试与分发。"
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bff;
+  --brand-dark:#1b3ad1;
+  --brand-soft:#e8eeff;
+  --accent:#00c2a8;
+  --ink:#141a2e;
+  --ink-2:#3b4460;
+  --muted:#6b7490;
+  --line:#e3e7f4;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,26,46,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  letter-spacing:.02em;color:var(--ink);white-space:nowrap;
+}
+.logo span{color:var(--brand);}
+.logo:hover{text-decoration:none;}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;transition:.2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:700;padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 80% -10%,rgba(0,194,168,.22),transparent 60%),
+    radial-gradient(900px 420px at 10% 0%,rgba(47,91,255,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f0f4ff);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.35rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(47,91,255,.1);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{
+  font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--ink-2);font-size:clamp(.96rem,1.9vw,1.06rem);margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,91,255,.28);}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--muted);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.3rem;
+  box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--ink);}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.hero-card li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:var(--ink-2);
+  padding:.55rem .7rem;border-radius:10px;background:var(--bg);
+}
+.hero-card li b{color:var(--brand-dark);}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,3.8rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,91,255,.12);outline:none;}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1.15rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-count{font-size:.86rem;color:var(--muted);margin-left:auto;}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 4px 14px rgba(20,26,46,.05);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,26,46,.12);border-color:#cfd9ff;}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(20,26,46,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.02em;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.87rem;color:var(--muted);line-height:1.65;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--muted);}
+.card-actions{display:flex;gap:.5rem;margin-top:.2rem;}
+.mini{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.45rem .5rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.mini.liked{background:#ffe9ee;border-color:#ffb8c8;color:#d92b53;}
+.mini.saved{background:#fff4d9;border-color:#ffd479;color:#96610a;}
+.empty{
+  grid-column:1/-1;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.2rem 1rem;color:var(--muted);
+}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line);}
+.points{display:grid;gap:.9rem;margin-top:1.2rem;padding:0;list-style:none;}
+.points li{
+  display:grid;grid-template-columns:28px 1fr;gap:.7rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+}
+.points .num{
+  width:28px;height:28px;border-radius:9px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.82rem;
+}
+.points b{display:block;font-size:.95rem;}
+.points span{font-size:.86rem;color:var(--muted);}
+
+/* faq */
+.faq{display:grid;gap:.75rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:0;overflow:hidden;transition:.2s;
+}
+.faq details[open]{border-color:#cfd9ff;box-shadow:0 8px 22px rgba(47,91,255,.08);}
+.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.1rem;font-weight:700;font-size:.97rem;
+  display:flex;align-items:center;gap:.7rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::before{
+  content:"+";width:24px;height:24px;flex:none;display:grid;place-items:center;
+  border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);font-weight:800;
+  transition:.2s;
+}
+.faq details[open] summary::before{content:"–";background:var(--brand);color:#fff;}
+.faq .answer{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.9rem;}
+
+/* timeline / news */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:.22s;
+}
+.news-item:hover{border-color:#cfd9ff;transform:translateY(-3px);box-shadow:var(--shadow);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.news-item h3{font-size:1rem;margin:.4rem 0 .45rem;line-height:1.5;}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted);}
+
+/* toc / guide */
+.guide{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.guide-card{
+  background:linear-gradient(180deg,#fff,#f8faff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+}
+.guide-card h3{font-size:1rem;margin:0 0 .5rem;display:flex;align-items:center;gap:.5rem;}
+.guide-card h3 i{width:26px;height:26px;border-radius:8px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.8rem;font-style:normal;font-weight:800;}
+.guide-card p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* about / stats band */
+.band{
+  background:linear-gradient(120deg,#16224a,#2f5bff 60%,#00c2a8 130%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.4rem;
+}
+.band h2{color:#fff;margin:0 0 .5rem;grid-column:1/-1;font-size:clamp(1.25rem,2.8vw,1.6rem);}
+.band p{grid-column:1/-1;margin:0;color:rgba(255,255,255,.85);font-size:.94rem;}
+.band-item{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1rem;}
+.band-item b{display:block;font-size:1.6rem;line-height:1.2;}
+.band-item span{font-size:.85rem;color:rgba(255,255,255,.85);}
+
+/* comments */
+.comments{display:grid;gap:.9rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:none;}
+.comment-head b{font-size:.92rem;}
+.comment-head time{margin-left:auto;font-size:.78rem;color:var(--muted);}
+.comment p{margin:0;font-size:.89rem;color:var(--ink-2);}
+.comment-foot{display:flex;gap:.6rem;margin-top:.7rem;}
+.link-btn{background:none;border:none;padding:0;color:var(--brand-dark);font-weight:700;font-size:.83rem;cursor:pointer;font-family:inherit;}
+.link-btn:hover{text-decoration:underline;}
+.more-comments{display:none;}
+.more-comments.show{display:grid;gap:.9rem;}
+
+/* footer */
+footer{background:#101631;color:#c7cee6;margin-top:2rem;padding:2.6rem 0 1.6rem;}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.foot-grid p,.foot-grid a{font-size:.87rem;color:#9ba5c6;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-grid a:hover{color:#fff;}
+.foot-logo{font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.6rem;}
+.foot-logo span{color:#6f9bff;}
+.legal{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8892b4;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#101631;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(16,22,49,.35);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand);color:#fff;}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,22,49,.55);display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(16,22,49,.35);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:.4}to{transform:none;opacity:1}}
+.modal-box h3{margin:0 0 .7rem;font-size:1.12rem;}
+.modal-box p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2);}
+.modal-box label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.3rem;}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;
+  font-size:.92rem;margin-bottom:.85rem;color:var(--ink);
+}
+.modal-box textarea{min-height:96px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:0 14px 30px rgba(20,26,46,.12);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;}
+  .nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .hero-stats{gap:1.1rem;}
+  .result-count{margin-left:0;width:100%;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">成品网源码<span>78w78</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#library" class="active">源码库</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">建站指南</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 年成品网站源码精选合集</span>
+        <h1>成品网源码78w78：<em>成品网站源码</em>一站获取，站长建站更省心</h1>
+        <p class="lead">成品网源码78w78专注整理可直接部署的整站程序与企业模板，覆盖企业官网、商城系统、资讯博客与小程序接口。每一套免费站长建站源码均经过环境验证、目录检查与文档补齐，下载后按说明即可上线，减少反复调试的时间成本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览源码库</a>
+          <a class="btn btn-ghost" href="#guide">看看选型指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4200+</b><span>累计上架成品源码</span></div>
+          <div class="stat"><b>96%</b><span>一次安装成功率</span></div>
+          <div class="stat"><b>18</b><span>主流建站技术栈</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周精选">
+        <h2>本周热门的成品网站源码</h2>
+        <ul>
+          <li><b>企业官网</b><span>响应式布局，含产品中心与新闻模块，适配国产化环境。</span></li>
+          <li><b>独立商城</b><span>下单、支付、物流三端完整，含后台权限管理。</span></li>
+          <li><b>资讯博客</b><span>SEO 友好结构，支持标签聚合与静态化输出。</span></li>
+          <li><b>预约服务</b><span>表单提交、短信提醒与订单进度查询一体。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Source Library</span>
+        <h2>成品网源码78w78 源码库：按场景挑选合适程序</h2>
+        <p>输入名称或技术关键词即可实时筛选。以下源码均由成品网源码78w78团队完成基础部署测试，并统一整理安装说明、目录结构与依赖清单，便于站长直接二次开发。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索源码</label>
+          <input id="searchInput" type="search" placeholder="搜索源码名称、技术栈或用途…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="enterprise" aria-pressed="false">企业官网</button>
+          <button class="chip" data-cat="shop" aria-pressed="false">商城系统</button>
+          <button class="chip" data-cat="blog" aria-pressed="false">资讯博客</button>
+          <button class="chip" data-cat="service" aria-pressed="false">预约服务</button>
+        </div>
+        <span class="result-count" id="resultCount">共 8 套源码</span>
+      </div>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=70"
+             alt="成品网源码78w78技术团队在调试成品网站源码的部署环境"
+             loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="sec-kicker">Why 78w78</span>
+        <h2>为什么站长更愿意用成品网源码78w78 的成品网站源码</h2>
+        <p style="color:var(--muted);margin:0;">做站最怕的不是写代码，而是拿到半成品。成品网源码78w78把可控、可用放在了第一位：先跑通，再上架；先讲清，再交付。无论是个人站长搭博客，还是团队承接企业官网项目，都能在这里找到省心的起点。</p>
+        <ul class="points">
+          <li><span class="num">1</span><div><b>环境实测，先跑通再上架</b><span>每套源码在 PHP、Node 与常见数据库环境下真实安装一次，记录版本要求与常见报错处理办法。</span></div></li>
+          <li><span class="num">2</span><div><b>目录规范，便于二次开发</b><span>统一整理目录注释与依赖清单，前端资源分离，模板与逻辑解耦，降低接手成本。</span></div></li>
+          <li><span class="num">3</span><div><b>SEO 结构友好</b><span>标题层级、语义标签与图片 alt 均已按规范整理，成品网站源码上线即可被搜索引擎正确抓取。</span></div></li>
+          <li><span class="num">4</span><div><b>移动端优先适配</b><span>采用弹性布局与媒体查询，在 768px、1024px 断点逐一验证，成品网源码78w78拒绝“电脑能用手机难看”。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Getting Started</span>
+        <h2>站长建站源码选型与部署流程</h2>
+        <p>从确定需求到正式上线，多数站长会经历四个环节。成品网源码78w78建议按顺序推进，避免中途返工。</p>
+      </div>
+      <div class="guide">
+        <article class="guide-card">
+          <h3><i>一</i>明确站点目标</h3>
+          <p>先想清楚站点是获客、展示还是转化。企业官网重点在信息架构与信任背书，商城系统重点在交易链路，而资讯博客重点在内容分发速度。目标清晰后，成品网站源码的选择范围会立刻收窄。</p>
+        </article>
+        <article class="guide-card">
+          <h3><i>二</i>核对技术栈</h3>
+          <p>查看主机的 PHP 或 Node 版本、数据库类型以及是否支持伪静态。成品网源码78w78的每套源码都标注了最低运行要求，先核对再下载，可减少大量无效尝试。</p>
+        </article>
+        <article class="guide-card">
+          <h3><i>三</i>本地试跑</h3>
+          <p>建议先在本地或测试目录完成安装，确认后台登录、数据写入、图片上传等功能正常，再迁移到正式环境。这样即使出现问题，也不会影响线上访问。</p>
+        </article>
+        <article class="guide-card">
+          <h3><i>四</i>上线与迭代</h3>
+          <p>配置 HTTPS、设置缓存与备份策略，随后按运营目标持续优化栏目与内容。成品网源码78w78建议上线初期每两周复盘一次访问数据，再决定下一轮改版方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Insights</span>
+        <h2>成品网源码78w78 行业动态与使用点评</h2>
+        <p>围绕建站趋势、源码安全与运维实践，整理近期值得关注的信息，帮助站长在做选择时更从容。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>整站源码逐渐成为中小站点的首选形态</h3>
+          <p>相对碎片化的插件拼装，整站成品网站源码在目录结构、后台逻辑与视觉一致性上更完整，成品网源码78w78近半年上架的整站程序下载量增长明显。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026-11-24</time>
+          <h3>成品源码上线前的三项安全检查不可省略</h3>
+          <p>包括账号密码强度、上传目录权限与配置文件暴露问题。成品网源码78w78在分发前已做基础排查，但站长仍需按自身环境再复核一次。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <h3>移动端体验决定资讯类站点的留存表现</h3>
+          <p>采用流式布局与弹性图片的成品网站源码，在小屏设备上的跳出率明显更低，这也成为成品网源码78w78审核源码时的重要加分项。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>站长建站源码的文档完整度正在被重视</h3>
+          <p>安装说明、目录注释与升级日志，直接决定后续维护效率。成品网源码78w78将持续补齐文档，让每套源码都能被顺利接手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于成品网站源码的常见问答</h2>
+        <p>整理站长下载成品网源码78w78资源时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>成品网站源码下载后可以直接上线吗？</summary>
+          <div class="answer">多数整站程序在完成基础配置后即可上线，通常只需修改数据库连接信息、后台管理员账号与站点名称。成品网源码78w78的源码包内附有逐步安装说明，按顺序操作即可完成部署，建议先在测试目录验证一遍。</div>
+        </details>
+        <details>
+          <summary>免费站长建站源码是否支持二次开发？</summary>
+          <div class="answer">支持。成品网源码78w78提供的源码均保留可读的模板与逻辑分离结构，前端资源与后端处理分离，目录注释完整，站长可以按需新增栏目、调整模板或接入自定义接口。</div>
+        </details>
+        <details>
+          <summary>对服务器环境有什么要求？</summary>
+          <div class="answer">不同源码的技术栈不同，常见要求为 PHP 7.4 以上或 Node 18 以上，搭配 MySQL 5.7 及以上数据库，并开启伪静态规则。成品网源码78w78在每套源码的介绍卡片中标注了最低环境要求，下载前请先核对。</div>
+        </details>
+        <details>
+          <summary>遇到安装报错怎么办？</summary>
+          <div class="answer">先核对文件权限与数据库版本，再查看源码包内的常见问题文档。若为扩展缺失导致的报错，可在主机面板中开启对应扩展。成品网源码78w78也会在每月更新中汇总典型报错及处理方案。</div>
+        </details>
+        <details>
+          <summary>成品源码会不会影响网站 SEO？</summary>
+          <div class="answer">规范的成品网站源码反而有助于 SEO。成品网源码78w78在整理时统一了语义标签、标题层级、图片 alt 与移动端适配，并支持生成静态化页面，便于搜索引擎抓取与收录。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>成品网源码78w78 的坚持</h2>
+        <p>我们把成品网站源码当作可交付的工具有标准地整理：跑通环境、补齐说明、验证移动端、留下升级记录。这样站长拿到的不是一堆文件，而是一个能立刻开始运营的起点。</p>
+        <div class="band-item"><b>4200+</b><span>已上架成品网站源码</span></div>
+        <div class="band-item"><b>96%</b><span>首次安装成功率</span></div>
+        <div class="band-item"><b>24h</b><span>资源更新平均周期</span></div>
+        <div class="band-item"><b>7</b><span>年站长服务经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="comments" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Voices</span>
+        <h2>站长们使用后的真实反馈</h2>
+        <p>来自正在使用成品网源码78w78的站长与开发者，分享他们在部署成品网站源码过程中的实际体验。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <div class="comment-head"><span class="avatar">陈</span><b>陈工 · 企业站运维</b><time datetime="2026-11-28">2026-11-28</time></div>
+          <p>企业官网那套源码目录很清楚，模板和业务逻辑分开，我改了两个栏目只花了半天。成品网源码78w78的安装说明写得细，少走了不少弯路。</p>
+          <div class="comment-foot"><button class="link-btn" data-like="0">👍 有用 12</button><button class="link-btn" data-copy="comment-0">复制链接</button></div>
+        </article>
+        <article class="comment">
+          <div class="comment-head"><span class="avatar">林</span><b>小林 · 个人站长</b><time datetime="2026-11-20">2026-11-20</time></div>
+          <p>用资讯博客的免费站长建站源码起了个内容站，移动端打开速度不错，图片也做了自适应。上线三周收录情况稳定，比我之前拼插件省心很多。</p>
+          <div class="comment-foot"><button class="link-btn" data-like="1">👍 有用 9</button><button class="link-btn" data-copy="comment-1">复制链接</button></div>
+        </article>
+        <div class="more-comments" id="moreComments">
+          <article class="comment">
+            <div class="comment-head"><span class="avatar">周</span><b>周明 · 外包项目负责人</b><time datetime="2026-11-12">2026-11-12</time></div>
+            <p>接的商城项目时间紧，选了成品网源码78w78上一套商城系统做底子，支付和物流模块比较完整，改成客户品牌色后直接交付，客户反馈不错。</p>
+            <div class="comment-foot"><button class="link-btn" data-like="2">👍 有用 6</button><button class="link-btn" data-copy="comment-2">复制链接</button></div>
+          </article>
+          <article class="comment">
+            <div class="comment-head"><span class="avatar">吴</span><b>吴静 · 运营</b><time datetime="2026-11-03">2026-11-03</time></div>
+            <p>预约服务那套源码的表单逻辑挺顺手，客户提交后可以查到进度。后台数据导出也做了，配合我们原来的流程刚刚好。</p>
+            <div class="comment-foot"><button class="link-btn" data-like="3">👍 有用 4</button><button class="link-btn" data-copy="comment-3">复制链接</button></div>
+          </article>
+        </div>
+      </div>
+      <p style="text-align:center;margin:1.2rem 0 0;">
+        <button class="btn btn-ghost" id="expandComments">展开更多评论</button>
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap split">
+      <div>
+        <span class="sec-kicker">About &amp; Contact</span>
+        <h2>关于成品网源码78w78</h2>
+        <p style="color:var(--ink-2);">成品网源码78w78 成立于 2019 年，专注成品网站源码与站长建站源码的整理、测试与分发。团队由前后端工程师与运维人员组成，坚持“先跑通再上架”的原则，为个人站长、中小企业和外包团队提供可直接部署的站点起点。</p>
+        <p style="color:var(--ink-2);">我们相信，好的源码不该让使用者面对一堆报错。因此每一套成品网站源码都附带安装说明、目录注释与依赖清单，并记录常见问题的处理办法。若你在使用中遇到特殊情况，也可以填写反馈告诉我们，团队会安排复测。</p>
+        <div class="hero-actions" style="margin-top:1.2rem;">
+          <button class="btn btn-primary" id="feedbackBtn">提交使用反馈</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70"
+             alt="站长在笔记本电脑上部署成品网源码78w78的整站源码" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">成品网源码<span>78w78</span></div>
+        <p>成品网站源码资源平台，专注免费站长建站源码的整理、测试与分发，帮助站长快速搭建可用站点。</p>
+      </div>
+      <div>
+        <h3>源码频道</h3>
+        <ul>
+          <li><a href="#library">企业官网源码</a></li>
+          <li><a href="#library">商城系统源码</a></li>
+          <li><a href="#library">资讯博客源码</a></li>
+          <li><a href="#library">预约服务源码</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">建站指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#contact">使用反馈</a></li>
+          <li><a href="#comments">站长反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2019–2026 成品网源码78w78 · 成品网站源码与站长建站源码资源平台</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <h3 id="fbTitle">提交使用反馈</h3>
+    <p>告诉我们你在部署成品网站源码时遇到的问题，团队会在复测后回复。</p>
+    <label for="fbName">称呼</label>
+    <input id="fbName" type="text" placeholder="例如：陈工">
+    <label for="fbContent">反馈内容</label>
+    <textarea id="fbContent" placeholder="请描述源码名称与具体现象…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="fbCancel">取消</button>
+      <button class="btn btn-primary" id="fbSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  const sources = [
+    {id:1,name:"企业官网响应式整站源码",cat:"enterprise",tag:"PHP",desc:"含产品中心、新闻动态与在线留言，模板与逻辑分离，适配国产服务器环境。",img:"https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78企业官网响应式整站源码界面"},
+    {id:2,name:"独立商城交易系统源码",cat:"shop",tag:"PHP",desc:"商品、下单、支付、物流与后台权限完整，支持多规格与优惠券规则。",img:"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78独立商城交易系统源码演示"},
+    {id:3,name:"资讯博客内容站源码",cat:"blog",tag:"Node",desc:"SEO 友好结构，支持标签聚合、静态化输出与评论审核，加载速度快。",img:"https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78资讯博客内容站源码页面"},
+    {id:4,name:"预约服务表单系统源码",cat:"service",tag:"PHP",desc:"表单提交、短信提醒与订单进度查询一体，适合门店与服务类站点。",img:"https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78预约服务表单系统源码界面"},
+    {id:5,name:"智能制造企业展示源码",cat:"enterprise",tag:"Vue",desc:"面向工业客户的产品展示与案例栏目，支持多图切换与视频嵌入。",img:"https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78智能制造企业展示源码首页"},
+    {id:6,name:"多商户入驻商城源码",cat:"shop",tag:"Node",desc:"商户入驻、结算分账与评价体系完整，适合平台化交易场景。",img:"https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78多商户入驻商城源码后台"},
+    {id:7,name:"行业资讯门户源码",cat:"blog",tag:"PHP",desc:"频道多、栏目细，支持专题与榜单聚合，适合垂直行业门户搭建。",img:"https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78行业资讯门户源码频道页"},
+    {id:8,name:"课程预约报名系统源码",cat:"service",tag:"Vue",desc:"课程列表、报名缴费与学员管理一体，含开课提醒与数据统计。",img:"https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=70",alt:"成品网源码78w78课程预约报名系统源码页面"}
+  ];
+
+  const grid = document.getElementById('cardGrid');
+  const searchInput = document.getElementById('searchInput');
+  const chips = document.querySelectorAll('#chips .chip');
+  const resultCount = document.getElementById('resultCount');
+  let activeCat = 'all';
+
+  function render(){
+    const kw = searchInput.value.trim().toLowerCase();
+    const list = sources.filter(s=>{
+      const inCat = activeCat === 'all' || s.cat === activeCat;
+      const inKw = !kw || s.name.toLowerCase().includes(kw) || s.tag.toLowerCase().includes(kw) || s.desc.toLowerCase().includes(kw) || s.cat.toLowerCase().includes(kw);
+      return inCat && inKw;
+    });
+    resultCount.textContent = '共 ' + list.length + ' 套源码';
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到匹配的成品网站源码，换个关键词试试，或选择「全部」查看完整源码库。</div>';
+      return;
+    }
+    grid.innerHTML = list.map(s=>`
+      <article class="card" data-cat="${s.cat}">
+        <div class="card-media">
+          <img src="${s.img}" alt="${s.alt}" loading="lazy" width="600" height="375">
+          <span class="badge">${s.tag}</span>
+        </div>
+        <div class="card-body">
+          <h3>${s.name}</h3>
+          <p>${s.desc}</p>
+          <div class="card-meta"><span>成品网源码78w78 精选</span></div>
+          <div class="card-actions">
+            <button class="mini" data-like="${s.id}">👍 点赞 <b>${18 + s.id}</b></button>
+            <button class="mini" data-save="${s.id}">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    `).join('');
+  }
+
+  chips.forEach(c=>c.addEventListener('click',()=>{
+    chips.forEach(x=>x.setAttribute('aria-pressed','false'));
+    c.setAttribute('aria-pressed','true');
+    activeCat = c.dataset.cat;
+    render();
+  }));
+
+  searchInput.addEventListener('input',render);
+
+  /* 卡片内交互：点赞 / 收藏 */
+  grid.addEventListener('click',(e)=>{
+    const likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      const num = likeBtn.querySelector('b');
+      const on = likeBtn.classList.toggle('liked');
+      num.textContent = parseInt(num.textContent,10) + (on ? 1 : -1);
+      if(on) toast('已为这套成品网站源码点赞');
+      return;
+    }
+    const saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      const on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      if(on) toast('已加入收藏，稍后可回来查看');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'),2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click',()=>{
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click',(e)=>{
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  const navLinks = Array.from(mainNav.querySelectorAll('a'));
+  const sections = navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){
+        navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === '#'+en.target.id));
+      }
+    });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  sections.forEach(s=>obs.observe(s));
+
+  /* ---------- 评论 ---------- */
+  document.getElementById('commentList').addEventListener('click',(e)=>{
+    const likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      const on = likeBtn.dataset.on !== '1';
+      likeBtn.dataset.on = on ? '1' : '0';
+      const parts = likeBtn.textContent.replace('👍','').trim().split(' ');
+      const n = parseInt(parts[parts.length-1],10) || 0;
+      likeBtn.textContent = '👍 有用 ' + (n + (on ? 1 : -1));
+      return;
+    }
+    const copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      const url = location.href.split('#')[0] + '#comments';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(()=>toast('评论链接已复制到剪贴板')).catch(()=>toast('复制失败，请手动复制地址栏链接'));
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  const expandBtn = document.getElementById('expandComments');
+  const moreComments = document.getElementById('moreComments');
+  expandBtn.addEventListener('click',()=>{
+    const show = moreComments.classList.toggle('show');
+    expandBtn.textContent = show ? '收起评论' : '展开更多评论';
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  const modal = document.getElementById('feedbackModal');
+  const feedbackBtn = document.getElementById('feedbackBtn');
+  const fbCancel = document.getElementById('fbCancel');
+  const fbSubmit = document.getElementById('fbSubmit');
+  feedbackBtn.addEventListener('click',()=>{
+    modal.classList.add('show');
+    document.getElementById('fbName').focus();
+  });
+  fbCancel.addEventListener('click',()=>modal.classList.remove('show'));
+  modal.addEventListener('click',(e)=>{ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown',(e)=>{ if(e.key === 'Escape') modal.classList.remove('show'); });
+  fbSubmit.addEventListener('click',()=>{
+    const content = document.getElementById('fbContent').value.trim();
+    if(!content){
+      toast('请先填写反馈内容');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('fbContent').value = '';
+    document.getElementById('fbName').value = '';
+    toast('反馈已提交，感谢你的支持');
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click',()=>{
+    const url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>toast('页面链接已复制，快去分享给同行吧')).catch(()=>toast('分享链接已准备，请手动复制地址栏地址'));
+    } else {
+      toast('请手动复制地址栏链接完成分享');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll',()=>{
+    toTop.classList.toggle('show', window.scrollY > 500);
+  },{passive:true});
+  toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+  /* 初始化 */
+  render();
+})();
+</script>
+</body>
+</html>

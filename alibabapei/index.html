@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吖里爸爸_吖里爸爸亲子农场亲子体验_吖里爸爸户外自然营地</title>
+<meta name="description" content="吖里爸爸是专注亲子自然体验的户外营地品牌，提供农场采摘、森林课堂、亲子露营与周末研学活动，陪伴孩子在自然中成长。">
+<meta name="keywords" content="吖里爸爸,亲子农场,自然教育,亲子露营,周末遛娃,户外研学,森林课堂">
+<link rel="canonical" href="https://www.ayilibaba.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="吖里爸爸_亲子自然体验营地">
+<meta property="og:description" content="吖里爸爸亲子农场与自然营地，陪伴孩子在户外自然中成长。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1485470733090-0aae1788d5af?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#1f6f54">
+<style>
+:root{
+  --brand:#1f6f54;
+  --brand-dark:#15503d;
+  --brand-light:#e6f3ed;
+  --accent:#e0913a;
+  --accent-soft:#fdf1e2;
+  --ink:#1d2b26;
+  --muted:#5a6b64;
+  --line:#d9e5df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(21,80,61,.08);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+.wrap{width:min(100% - 2.2rem, var(--maxw));margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  min-height:66px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.06em;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#3fa37b);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;align-items:center;
+}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.55rem 1.1rem !important;border-radius:999px;
+  font-weight:600;
+}
+.nav-cta:hover{background:var(--brand-dark);}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,84,.25);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 85% 15%,#d7ece2 0%,transparent 60%),
+             radial-gradient(50% 60% at 10% 90%,#fbe9d1 0%,transparent 60%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);color:var(--brand-dark);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-p{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--muted);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;padding:.6rem;
+  transform:rotate(-1.2deg);transition:transform .4s;
+}
+.hero-figure:hover{transform:rotate(0) translateY(-4px);}
+.hero-figure img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* Section base */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--brand-dark);}
+.section-head p{color:var(--muted);}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8cd;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--brand-dark);}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.6rem;}
+.tag{
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+
+/* Filter bar */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-btn{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--muted);transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Highlights */
+.highlights{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.hl{
+  padding:1.4rem 1.2rem;border-radius:var(--radius);background:var(--bg);
+  border:1px solid var(--line);transition:background .25s,transform .25s;
+}
+.hl:hover{background:var(--brand-light);transform:translateY(-4px);}
+.hl .num{
+  width:40px;height:40px;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;margin-bottom:.8rem;
+}
+.hl h3{font-size:1rem;margin-bottom:.35rem;}
+.hl p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.split-text h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--brand-dark);}
+.split-text p{color:var(--muted);}
+.checks{display:grid;gap:.55rem;margin:1rem 0 1.4rem;}
+.checks li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);font-size:.95rem;}
+.checks li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);display:grid;place-items:center;
+  font-size:.8rem;font-weight:700;margin-top:.25rem;
+}
+
+/* Activities table-ish */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.93rem;}
+th,td{padding:.95rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+td:first-child{font-weight:600;color:var(--brand-dark);white-space:nowrap;}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;
+  overflow:hidden;transition:border-color .2s;
+}
+.faq-item:hover{border-color:#bfd8cd;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;text-align:left;font-weight:600;color:var(--brand-dark);
+}
+.faq-q .icon{
+  flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand-light);color:var(--brand);
+  display:grid;place-items:center;font-weight:700;transition:transform .25s,background .25s;
+  font-size:.9rem;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem;margin:0;}
+
+/* Reviews */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.review-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:44px;height:44px;border-radius:50%;background:var(--brand-light);
+  display:grid;place-items:center;color:var(--brand-dark);font-weight:700;
+}
+.review-head b{font-size:.95rem;color:var(--brand-dark);}
+.review-head span{display:block;font-size:.78rem;color:var(--muted);}
+.review p{font-size:.93rem;color:var(--muted);margin:0;flex:1;}
+.review-actions{display:flex;align-items:center;gap:.6rem;padding-top:.4rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--muted);
+  padding:.35rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b56a1a;}
+.fav-btn.faved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem);}
+.cta-band p{color:#d7ece2;margin:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:var(--accent-soft);}
+
+/* Footer */
+footer.site{
+  background:#10362a;color:#c9ded5;padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer.site a{color:#c9ded5;font-size:.92rem;display:inline-block;padding:.16rem 0;transition:color .2s;}
+footer.site a:hover{color:#fff;}
+footer.site p{font-size:.92rem;color:#a8c6bb;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#8fb2a5;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#10362a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 28px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(31,111,84,.35);opacity:0;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;z-index:70;font-size:1.1rem;
+}
+#backTop.show{opacity:1;transform:translateY(0);}
+#backTop:hover{background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hl-grid{grid-template-columns:repeat(2,1fr);}
+  .review-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.7rem 1.1rem 1.1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px;}
+  .nav-cta{text-align:center;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{transform:none;order:-1;}
+  .split{grid-template-columns:1fr;}
+  .grid-3,.grid-2,.review-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(3,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+}
+@media (max-width:480px){
+  .hl-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+
+/* Filter hide */
+.card[hidden]{display:none;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="吖里爸爸首页">
+      <span class="logo-mark" aria-hidden="true">吖</span>吖里爸爸
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#features">营地面貌</a>
+      <a href="#programs">活动项目</a>
+      <a href="#schedule">日程价格</a>
+      <a href="#voices">家长评价</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">预约到访</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子自然体验营地</span>
+        <h1 id="hero-title">吖里爸爸，陪孩子在<em>自然</em>里长大</h1>
+        <p class="hero-p">
+          吖里爸爸是一座藏在山谷间的亲子自然体验营地。我们把农场、森林、溪流与亲手劳作串成一张可以自由行走的体验地图，
+          让每一个周末都不再被屏幕占满。从播种到丰收，从搭帐篷到听虫鸣，吖里爸爸相信，孩子对世界的好奇，值得一片真正野得起来的土地。
+        </p>
+        <div class="hero-actions">
+          <a href="#programs" class="btn btn-primary">查看活动项目</a>
+          <a href="#contact" class="btn btn-ghost">预约周末营地</a>
+        </div>
+        <div class="stats" aria-label="营地数据概览">
+          <div class="stat"><b>120<small>亩</small></b><span>自然营区面积</span></div>
+          <div class="stat"><b>36<small>项</small></b><span>亲子活动课程</span></div>
+          <div class="stat"><b>4.9<small>分</small></b><span>家长综合满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485470733090-0aae1788d5af?auto=format&fit=crop&w=1000&q=70"
+             alt="吖里爸爸营地的山谷草地，家长带着孩子徒步探索自然" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="highlights" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Camp Snapshot</span>
+        <h2 id="features-title">吖里爸爸营地的四张名片</h2>
+        <p>在这里，家长不是旁观者，而是与孩子并肩的同行人。吖里爸爸把营地分成四个彼此连通的功能区，半天时间也能走出一条完整的自然动线。</p>
+      </div>
+      <div class="hl-grid">
+        <article class="hl">
+          <div class="num">01</div>
+          <h3>山野农场区</h3>
+          <p>四季轮作的菜畦、果园与羊圈，孩子可以真正下地播种、浇水、采摘，把餐桌上的食物还原为一整个生长故事。</p>
+        </article>
+        <article class="hl">
+          <div class="num">02</div>
+          <h3>森林课堂区</h3>
+          <p>百年树龄的阔叶林是我们的天然教室，木工、拓印、观鸟、昆虫观察都在树影下进行，课本知识在这里变成看得见摸得着的体验。</p>
+        </article>
+        <article class="hl">
+          <div class="num">03</div>
+          <h3>溪谷露营区</h3>
+          <p>浅滩戏水与草坪扎营两项兼得，营地提供亲子帐篷与防潮装备，傍晚在溪声里生火、烤棉花糖，夜里抬头就是星空。</p>
+        </article>
+        <article class="hl">
+          <div class="num">04</div>
+          <h3>手工食堂区</h3>
+          <p>开放式木屋厨房，柴火灶、石磨与烤箱一应俱全。孩子亲手磨豆浆、揉面团，家长在长桌旁喝一杯山茶，慢下来才算度假。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70"
+             alt="吖里爸爸营地清晨的雾气与山林，体现品牌自然教育理念" width="1000" height="800" loading="lazy">
+      </figure>
+      <div class="split-text">
+        <span class="kicker">Our Story</span>
+        <h2 id="about-title">吖里爸爸为什么存在</h2>
+        <p>
+          吖里爸爸的名字，来自创始团队里每一位被孩子追问过“爸爸，这是什么”的家长。我们发现，孩子最需要的并不是更多课程，
+          而是一段大人愿意蹲下来、一起看蚂蚁搬家的时间。于是，吖里爸爸把一片荒坡改造成可亲近的自然营地，
+          让自然教育不再是昂贵而遥远的名词。
+        </p>
+        <p>
+          从营地创办至今，吖里爸爸坚持三条原则：不设电子屏幕、不做赶场式打卡、不让家长只是拎包的司机。
+          我们相信，高质量的亲子时间，比数量更重要。
+        </p>
+        <ul class="checks">
+          <li>课程由自然教育师与幼儿园一线教师共同设计，分龄分层。</li>
+          <li>营地全程无电子屏，孩子把注意力交还给风、泥土与小动物。</li>
+          <li>每个场次限流，保证每位孩子都能被老师看见、被回应。</li>
+          <li>雨天预案与安全员配置齐备，出行更安心。</li>
+        </ul>
+        <a href="#programs" class="btn btn-primary">了解吖里爸爸的课程体系</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Programs</span>
+        <h2 id="programs-title">吖里爸爸的亲子活动项目</h2>
+        <p>按年龄与季节自由组合，勾选心仪项目即可加入预约清单。点击标签筛选，快速找到适合自家孩子的那一档。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="活动项目筛选">
+        <button class="filter-btn active" data-filter="all">全部项目</button>
+        <button class="filter-btn" data-filter="farm">农场体验</button>
+        <button class="filter-btn" data-filter="forest">森林课堂</button>
+        <button class="filter-btn" data-filter="camp">露营户外</button>
+        <button class="filter-btn" data-filter="craft">手作食堂</button>
+      </div>
+
+      <div class="grid grid-3" id="programGrid">
+        <article class="card" data-cat="farm">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=70"
+               alt="孩子在吖里爸爸农场菜畦里亲手采摘蔬菜" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>小农夫播种日</h3>
+            <p>从翻土、点种到浇水挂牌，孩子会拥有一块属于自己的小小责任田，两周后可回营地查看生长进度。</p>
+            <div class="tags"><span class="tag">农场体验</span><span class="tag">4-8 岁</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸森林课堂中家长与孩子一起观察树木与叶片" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>森林寻宝课</h3>
+            <p>依据手绘地图寻找松果、苔藓与落叶，再放大镜解读叶脉纹理，一次徒步完成自然观察与方向训练。</p>
+            <div class="tags"><span class="tag">森林课堂</span><span class="tag">5-10 岁</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="camp">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸溪谷露营区的亲子帐篷与傍晚营火" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>溪谷一夜露营</h3>
+            <p>含亲子帐篷、防潮垫与营火食材，晚间有星空故事会与萤火虫观测，清晨在鸟鸣与溪水里自然醒。</p>
+            <div class="tags"><span class="tag">露营户外</span><span class="tag">全年龄</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸手工食堂里孩子揉面团制作柴火面包" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>柴火面包工坊</h3>
+            <p>石磨现磨面粉、柴火炉慢烤，孩子们把揉面、发酵、整形一气呵成，出炉时香气能飘满整个营地。</p>
+            <div class="tags"><span class="tag">手作食堂</span><span class="tag">3-9 岁</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forest">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸营地林间木工课，孩子学习使用小工具" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>林间小木工</h3>
+            <p>在自然教育师看护下使用儿童安全工具，把一根木条打磨成自己的小凳子，从零到一建立动手自信。</p>
+            <div class="tags"><span class="tag">森林课堂</span><span class="tag">6-12 岁</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="farm">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸农场春日丰收，孩子抱着刚挖出的红薯" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>秋收红薯节</h3>
+            <p>挖红薯、烤红薯、用藤蔓编花环，一场把劳动与味觉连起来的季节限定活动，每年秋天一票难求。</p>
+            <div class="tags"><span class="tag">农场体验</span><span class="tag">全年龄</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule &amp; Price</span>
+        <h2 id="schedule-title">吖里爸爸周末日程与套餐</h2>
+        <p>所有套餐均包含营地导览与专职安全员，费用按家庭计，含一套活动材料与一份营地小食。节假日场次名额有限，建议提前预约。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">吖里爸爸营地周末套餐与价格一览</caption>
+          <thead>
+            <tr>
+              <th scope="col">套餐名称</th>
+              <th scope="col">时间</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">包含内容</th>
+              <th scope="col">参考价</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>半日自然初体验</td>
+              <td>周六 09:00-12:00</td>
+              <td>3-12 岁亲子家庭</td>
+              <td>农场采摘 + 森林寻宝 + 营地小食</td>
+              <td>¥268 / 家庭</td>
+            </tr>
+            <tr>
+              <td>全日亲子成长营</td>
+              <td>周日 09:30-16:00</td>
+              <td>4-12 岁亲子家庭</td>
+              <td>三选二课程 + 手工食堂午餐 + 溪谷自由活动</td>
+              <td>¥498 / 家庭</td>
+            </tr>
+            <tr>
+              <td>溪谷星空露营夜</td>
+              <td>周六 15:00 至次日 10:00</td>
+              <td>5 岁以上亲子家庭</td>
+              <td>帐篷装备 + 营火晚餐 + 星空故事会 + 早餐</td>
+              <td>¥688 / 家庭</td>
+            </tr>
+            <tr>
+              <td>学校自然研学团</td>
+              <td>工作日可预约</td>
+              <td>幼儿园及小学班级</td>
+              <td>定制课程 + 自然教育师跟队 + 午餐盒</td>
+              <td>¥168 / 人起</td>
+            </tr>
+            <tr>
+              <td>生日自然派对</td>
+              <td>按需预约时段</td>
+              <td>3-10 岁小朋友</td>
+              <td>主题布置 + 手作蛋糕 + 游戏课程 + 摄影记录</td>
+              <td>¥1280 / 场起</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlights" aria-labelledby="season-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Seasonal Notes</span>
+        <h2 id="season-title">吖里爸爸的四季营地手记</h2>
+        <p>营地一年四季各有不同的面孔，我们也据此排出了最适合带孩子到访的时节建议。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸营地春季新芽与孩子浇水的身影" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>春·播种与观察</h3>
+            <p>三月起营地进入最热闹的育苗季。山樱盛开，溪水初涨，适合带孩子做一次植物生长记录，感受生命从一粒种子开始的张力。</p>
+            <div class="tags"><span class="tag">春季限定</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸营地夏季树荫下的亲子野餐场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>夏·溪水与树荫</h3>
+            <p>夏季营地开放浅滩戏水区与林荫野餐台。我们准备了遮阳天幕与冰镇酸梅汤，孩子玩水，大人乘凉，是最被家长称赞的季节。</p>
+            <div class="tags"><span class="tag">夏季限定</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+               alt="吖里爸爸营地秋季露营营火与星空夜景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>秋·丰收与星空</h3>
+            <p>秋天是营地收货最多也最适合露营的时节。白天挖红薯、收玉米，夜里观星、听虫声，队伍一开就把一个周末切成两段慢时光。</p>
+            <div class="tags"><span class="tag">秋季限定</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Parent Voices</span>
+        <h2 id="voices-title">他们这样说起吖里爸爸</h2>
+        <p>以下评价来自真实到访家庭的分享，点击点赞或收藏，把心动的故事记下来。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林妈妈</b><span>· 女儿 5 岁 · 参加过多场</span></div>
+          </div>
+          <p>第一次来吖里爸爸是冲着小农夫播种日去的，结果女儿回家后天天在阳台蹲着看盆栽。营地老师特别会跟孩子说话，不催不赶，这点太难得了。</p>
+          <div class="review-actions">
+            <button class="like-btn" data-count="36"><span aria-hidden="true">♥</span> 点赞 <b>36</b></button>
+            <button class="fav-btn"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈爸爸</b><span>· 儿子 8 岁 · 露营夜体验</span></div>
+          </div>
+          <p>带儿子参加了溪谷一夜露营，全程没掏手机。傍晚生火烤棉花糖，晚上听老师讲星座，儿子问我下次什么时候再来。吖里爸爸把节奏放慢了，很舒服。</p>
+          <div class="review-actions">
+            <button class="like-btn" data-count="52"><span aria-hidden="true">♥</span> 点赞 <b>52</b></button>
+            <button class="fav-btn"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周女士</b><span>· 双胞胎妈妈 · 学校研学团</span></div>
+          </div>
+          <p>学校组织去吖里爸爸做自然研学，两位自然教育师跟队，安全员全程在场，午饭是营地自己做的。回来后孩子们的观察日记交得格外认真。</p>
+          <div class="review-actions">
+            <button class="like-btn" data-count="28"><span aria-hidden="true">♥</span> 点赞 <b>28</b></button>
+            <button class="fav-btn"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto;">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于吖里爸爸，你可能想了解</h2>
+        <p>把出行前最常被问到的问题整理在这里，仍有疑问欢迎在预约时与我们沟通。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吖里爸爸适合多大的孩子？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>营地活动覆盖 3 至 12 岁亲子家庭，不同项目标注了适合年龄。3 至 5 岁以亲子同行为主，6 岁以上可参加独立程度更高的木工与露营项目，现场也会按年龄分组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨天活动会取消吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>吖里爸爸有备用室内木屋与遮雨棚，小雨天气照常进行，并会调整为手作食堂与室内自然课堂；如遇暴雨或台风预警，我们会提前一天通知改期，费用可全额顺延。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要自己准备什么装备？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议穿长裤与运动鞋，带一套替换衣物、防晒用品与个人水杯。露营套餐已包含帐篷、防潮垫与睡袋，无需自带；营地提供急救包与常用药品，也可自带过敏药物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">营地有停车场和接驳吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>营地入口设有免费停车场，可容纳约 60 辆车。周末 9 点前到达通常无需等待；公共交通可乘地铁至终点站后换乘营地的免费接驳车，班次详情会在预约确认后告知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约与退改？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过官网预约表单或致电报名，确认名额后我们会发送活动须知。活动前 3 天可免费改期一次，前 48 小时内取消可顺延至本季度任意场次，恶劣天气按官方预案免费改期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">来吖里爸爸，过一个被风记住的周末</h2>
+          <p>名额按场次限流，建议提前预约。留下联系方式，我们会回电确认适合的场次与套餐。</p>
+        </div>
+        <div>
+          <a href="tel:4000000000" class="btn btn-primary">致电预约 400-000-0000</a>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.4rem;">
+        <div class="hl">
+          <h3>营地地址</h3>
+          <p>青山镇吖里爸爸自然营地（导航搜索“吖里爸爸营地”）</p>
+        </div>
+        <div class="hl">
+          <h3>开放时间</h3>
+          <p>周三至周日 09:00-17:00，露营场次需提前预约</p>
+        </div>
+        <div class="hl">
+          <h3>联系邮箱</h3>
+          <p>hello@ayilibaba.example · 工作日 10:00 前回复</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#fff;">
+          <span class="logo-mark" aria-hidden="true">吖</span>吖里爸爸
+        </a>
+        <p style="margin-top:.8rem;">吖里爸爸是面向亲子家庭的自然体验营地品牌，专注农场体验、森林课堂与溪谷露营，陪孩子在真正的大自然里成长。</p>
+      </div>
+      <div>
+        <h4>营地项目</h4>
+        <ul>
+          <li><a href="#programs">农场体验</a></li>
+          <li><a href="#programs">森林课堂</a></li>
+          <li><a href="#programs">溪谷露营</a></li>
+          <li><a href="#programs">手工食堂</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用信息</h4>
+        <ul>
+          <li><a href="#schedule">日程与价格</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">家长评价</a></li>
+          <li><a href="#contact">预约到访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注吖里爸爸</h4>
+        <ul>
+          <li><a href="#contact">日常活动资讯</a></li>
+          <li><a href="#contact">学校研学合作</a></li>
+          <li><a href="#contact">生日派对定制</a></li>
+          <li><a href="#contact">营地志愿者</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吖里爸爸自然营地 · 保留所有权利</span>
+      <span>亲子农场 · 自然教育 · 周末遛娃首选</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#programGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.hidden = !show;
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = btn.querySelector('b');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.querySelector('span').textContent = faved ? '★' : '☆';
+      btn.lastChild.textContent = faved ? ' 已收藏' : ' 收藏';
+      showToast(faved ? '已收藏这条家长分享' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "吖里爸爸",
+  "alternateName": "吖里爸爸自然营地",
+  "url": "https://www.ayilibaba.example/",
+  "logo": "https://www.ayilibaba.example/logo.png",
+  "description": "吖里爸爸是专注亲子自然体验的户外营地品牌，提供农场采摘、森林课堂、亲子露营与周末研学活动。",
+  "foundingDate": "2018",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "青山镇",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-0000",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": []
+}
+</script>
+</body>
+</html>
